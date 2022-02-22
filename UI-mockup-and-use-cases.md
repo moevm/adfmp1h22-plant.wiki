@@ -1,6 +1,6 @@
 ## UI mockup
 
-![image](https://user-images.githubusercontent.com/42917261/155225864-f9719aba-4ed8-41d7-bd5e-20cf74670706.png)
+![image](https://user-images.githubusercontent.com/42917261/155228839-5ee9e35b-8bb1-4fba-84c5-cbf27a7bc03e.png)
 
 ### Use cases
 1. Выбрать из предложенного списка растение для домашнего проращивания.
