@@ -3,7 +3,7 @@
 ## Последовательности взаимодействия
 
 ### 1. Добавление растения
-![image](https://user-images.githubusercontent.com/25860895/163683929-21991a98-0b29-45c5-ba47-37435a3d155b.png)
+![image](https://user-images.githubusercontent.com/25860895/163686616-bfa0eade-2f8b-40ff-9c47-95645c1c3ce3.png)
 
 |Клик|Долгое нажатие|Ввод текста|Возвращение назад|Всего|
 |--|--|--|--|--|
