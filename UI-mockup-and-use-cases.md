@@ -1,6 +1,7 @@
 # UI mockup
 
-![image](https://user-images.githubusercontent.com/42917261/155228839-5ee9e35b-8bb1-4fba-84c5-cbf27a7bc03e.png)
+![image](https://user-images.githubusercontent.com/25860895/163691621-22ceee60-fb4f-4b77-a9dc-a7d6ccbbb998.png)
+
 
 # Сценарии использования
 ## Сценарий использования - "Добавление растения"
