@@ -17,7 +17,7 @@
 |2|0|1|0|3|
 
 ### 3. Редактирование растения
-![image](https://user-images.githubusercontent.com/25860895/163684753-d804e0c5-60c1-4334-a4fd-7f9ae9f04f47.png)
+![image](https://user-images.githubusercontent.com/25860895/163684809-1aad51a3-7d14-44e0-8d04-438f081250d3.png)
 
 |Клик|Долгое нажатие|Ввод текста|Возвращение назад|Всего|
 |--|--|--|--|--|
